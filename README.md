@@ -76,7 +76,7 @@ ngrok http 5678
 Copy the forwarding URL ngrok gives you.
 
 ### 4. Configure the workflow in n8n
-- Import `n8n-workflow.json` (or build the workflow: Webhook Trigger → IF (action=completed AND conclusion=failure) → Set → AI Agent with MCP Client Tool + Chat Model → HTTP Request to Slack)
+- Import `CI_Triage_Agent_n8n_worflow.json` (or build the workflow: Webhook Trigger → IF (action=completed AND conclusion=failure) → Set → AI Agent with MCP Client Tool + Chat Model → HTTP Request to Slack)
 - Point the MCP Client Tool node at `http://mcp-server:8000/sse`
 - Publish the workflow to get a production webhook URL
 
