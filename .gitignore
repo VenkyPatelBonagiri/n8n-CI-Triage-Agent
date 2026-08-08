@@ -1,0 +1,6 @@
+.env
+mcp-server/data/
+__pycache__/
+*.pyc
+.DS_Store
+n8n_data/
